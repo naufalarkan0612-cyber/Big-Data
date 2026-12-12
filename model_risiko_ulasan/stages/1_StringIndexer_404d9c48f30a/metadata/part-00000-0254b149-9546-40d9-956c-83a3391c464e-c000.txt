@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1797115767038,"sparkVersion":"4.1.1","uid":"StringIndexer_404d9c48f30a","paramMap":{"inputCol":"cabang","outputCol":"cabang_idx"},"defaultParamMap":{"handleInvalid":"error","outputCol":"StringIndexer_404d9c48f30a__output","stringOrderType":"frequencyDesc"}}
