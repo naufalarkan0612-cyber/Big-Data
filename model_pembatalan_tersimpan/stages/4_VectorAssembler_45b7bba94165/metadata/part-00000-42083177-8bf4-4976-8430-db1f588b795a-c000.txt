@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1797113476839,"sparkVersion":"4.1.1","uid":"VectorAssembler_45b7bba94165","paramMap":{"inputCols":["kategori_vec","kota_vec","metode_vec","unit_terjual","harga_satuan","estimasi_pengiriman_hari"],"outputCol":"features"},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_45b7bba94165__output"}}
